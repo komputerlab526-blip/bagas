@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Gadget Modern</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        /* Styling Tabel Produk */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Styling Form */
+        .order-form {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"], 
+        input[type="number"], 
+        select, 
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Agar padding tidak merusak lebar */
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        .price-tag {
+            font-weight: bold;
+            color: #e67e22;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📱 TechStore ID</h1>
+    <p style="text-align: center;">Menyediakan perangkat teknologi terbaik untuk produktivitas Anda.</p>
+
+    <hr>
+
+    <h2>Daftar Produk</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Nama Produk</th>
+                <th>Deskripsi</th>
+                <th>Harga</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Smartphone X1</td>
+                <td>Layar 6.5 inch, RAM 8GB, Kamera 64MP.</td>
+                <td class="price-tag">Rp 3.500.000</td>
+            </tr>
+            <tr>
+                <td>Laptop Pro 14</td>
+                <td>Prosesor i7, SSD 512GB, Desain tipis & ringan.</td>
+                <td class="price-tag">Rp 12.000.000</td>
+            </tr>
+            <tr>
+                <td>Wireless Earbuds</td>
+                <td>Noise cancelling, baterai tahan 24 jam.</td>
+                <td class="price-tag">Rp 850.000</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="order-form">
+        <h2>Form Pemesanan</h2>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+            </div>
+
+            <div class="form-group">
+                <label for="produk">Pilih Produk:</label>
+                <select id="produk" name="produk" required>
+                    <option value="">-- Pilih Produk --</option>
+                    <option value="smartphone">Smartphone X1</option>
+                    <option value="laptop">Laptop Pro 14</option>
+                    <option value="earbuds">Wireless Earbuds</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="jumlah">Jumlah:</label>
+                <input type="number" id="jumlah" name="jumlah" min="1" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="alamat">Alamat Pengiriman:</label>
+                <textarea id="alamat" name="alamat" rows="3" placeholder="Alamat lengkap..." required></textarea>
+            </div>
+
+            <button type="submit">Konfirmasi Pesanan</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
